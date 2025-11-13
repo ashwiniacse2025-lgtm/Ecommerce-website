@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EliteCart | Login & Register</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="register-bg">
+
+  <header class="navbar">
+    <nav>
+      <ul class="nav-list">
+        <li class="nav-item"><a href="index.html">🏠 Home</a></li>
+        <li class="nav-item"><a href="products.html">🛍 Products</a></li>
+        <li class="nav-item"><a href="contact.html">📞 Contact</a></li>
+        <li class="nav-item"><a href="about.html">ℹ About</a></li>
+        <li class="nav-item"><a href="register.html" class="active">🔑 Login/Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1><span>EliteCart</span> Account</h1>
+
+    <div class="form-box">
+      <form id="registerForm" onsubmit="return validateRegister()">
+        <h2>Register</h2>
+        <input type="text" id="regName" placeholder="Full Name" required>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <input type="password" id="regPass" placeholder="Password" required>
+        <button type="submit">Register</button>
+      </form>
+
+      <form id="loginForm" onsubmit="return validateLogin()">
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPass" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>

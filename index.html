@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EliteCart | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: white;
+      background: url('https://img.freepik.com/free-photo/shopping-cart-laptop-online-shopping-concept_1423-26.jpg') 
+                  no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      height: 100vh;
+    }
+
+    
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: 0;
+    }
+
+    header, main {
+      position: relative;
+      z-index: 1;
+    }
+
+    .navbar {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: inline-flex;
+      gap: 25px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-item a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .nav-item a:hover,
+    .nav-item a.active {
+      color: #ffcc00;
+    }
+
+    .container {
+      text-align: center;
+      margin-top: 20vh;
+    }
+
+    h1 span {
+      color: #ffcc00;
+    }
+
+    .shop-btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background-color: #ff6600;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      margin-top: 25px;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .shop-btn:hover {
+      background-color: #ff8533;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <nav>
+      <ul class="nav-list">
+        <li class="nav-item"><a href="index.html" class="active">🏠 Home</a></li>
+        <li class="nav-item"><a href="products.html">🛍 Products</a></li>
+        <li class="nav-item"><a href="contact.html">📞 Contact</a></li>
+      
+        
+        <li class="nav-item"><a href="register.html">🔑 Login/Register</a></li>
+        <li class="nav-item"><a href="about.html">ℹ About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Welcome to <span>EliteCart</span>!</h1>
+    <p>Your one-stop shop for all your favorite products.</p>
+    <a href="products.html" class="shop-btn">🛒 Start Shopping</a>
+  </main>
+
+</body>
+</html>
